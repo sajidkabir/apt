@@ -1,0 +1,213 @@
+[
+  {
+    "package": "counter-uas-sim",
+    "version": "1.2.0",
+    "repo": "counter-uas-sim",
+    "pypi": "counter-uas-sim",
+    "commands": [
+      "counter-uas"
+    ],
+    "python_dependencies": [
+      "numpy"
+    ],
+    "apt_dependencies": [
+      "python3 (>= 3.10)",
+      "python3-numpy"
+    ],
+    "deb": "pool/main/c/counter-uas-sim/counter-uas-sim_1.2.0_all.deb",
+    "pyz": [
+      "pyz/counter-uas.pyz"
+    ],
+    "description": "Counter-UAS defence simulation for research and education: detection, tracking, threat assessment, and low-cost interceptor engagement analysis"
+  },
+  {
+    "package": "drone-autonomy-sim",
+    "version": "1.1.0",
+    "repo": "drone-autonomy-sim",
+    "pypi": "drone-autonomy-sim",
+    "commands": [
+      "drone-autonomy"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/d/drone-autonomy-sim/drone-autonomy-sim_1.1.0_all.deb",
+    "pyz": [
+      "pyz/drone-autonomy.pyz"
+    ],
+    "description": "Onboard autonomous decision-making for drones: sense-decide-act loop, A* planning, dynamic replanning, and battery-aware return-to-home"
+  },
+  {
+    "package": "drone-mission-planner",
+    "version": "1.2.0",
+    "repo": "drone-mission-planner",
+    "pypi": "drone-mission-planner",
+    "commands": [
+      "mission-planner"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/d/drone-mission-planner/drone-mission-planner_1.2.0_all.deb",
+    "pyz": [
+      "pyz/mission-planner.pyz"
+    ],
+    "description": "Multirotor mission planner: leg computation, polygon geofence checks, and energy feasibility with reserve margins"
+  },
+  {
+    "package": "e6b",
+    "version": "0.1.0",
+    "repo": "e6b",
+    "pypi": "e6b-flight-computer",
+    "commands": [
+      "e6b"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/e/e6b/e6b_0.1.0_all.deb",
+    "pyz": [
+      "pyz/e6b.pyz"
+    ],
+    "description": "E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs"
+  },
+  {
+    "package": "isa-aero",
+    "version": "1.1.0",
+    "repo": "isa-aero",
+    "pypi": "isa-aero",
+    "commands": [
+      "isa-aero"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/i/isa-aero/isa-aero_1.1.0_all.deb",
+    "pyz": [
+      "pyz/isa-aero.pyz"
+    ],
+    "description": "ISA atmosphere and aerodynamics utilities: layered standard atmosphere model, airspeed conversions, altimetry (pressure/density altitude, QNH/QFE), and basic aero quantities"
+  },
+  {
+    "package": "jarus-sora",
+    "version": "0.1.0",
+    "repo": "jarus-sora",
+    "pypi": "jarus-sora",
+    "commands": [
+      "jarus-sora"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/j/jarus-sora/jarus-sora_0.1.0_all.deb",
+    "pyz": [
+      "pyz/jarus-sora.pyz"
+    ],
+    "description": "JARUS SORA 2.5 risk assessment in Python: ground and air risk classes, TMPR, SAIL, and Operational Safety Objectives"
+  },
+  {
+    "package": "lidar-mission-planner",
+    "version": "0.1.0",
+    "repo": "lidar-mission-planner",
+    "pypi": "lidar-mission-planner",
+    "commands": [
+      "lidar-plan"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/l/lidar-mission-planner/lidar-mission-planner_0.1.0_all.deb",
+    "pyz": [
+      "pyz/lidar-plan.pyz"
+    ],
+    "description": "Airborne LiDAR mission planning in Python: swath geometry, pulse density, USGS 3DEP quality checks, flight lines, and export"
+  },
+  {
+    "package": "naca-airfoil",
+    "version": "1.1.0",
+    "repo": "naca-airfoil",
+    "pypi": "naca-airfoil",
+    "commands": [
+      "naca-airfoil"
+    ],
+    "python_dependencies": [
+      "numpy",
+      "matplotlib"
+    ],
+    "apt_dependencies": [
+      "python3 (>= 3.10)",
+      "python3-numpy",
+      "python3-matplotlib"
+    ],
+    "deb": "pool/main/n/naca-airfoil/naca-airfoil_1.1.0_all.deb",
+    "pyz": [
+      "pyz/naca-airfoil.pyz"
+    ],
+    "description": "NACA 4-digit airfoil generator and analyzer: coordinates, thin-airfoil and panel-method aerodynamics, export and plotting"
+  },
+  {
+    "package": "notam-decoder",
+    "version": "0.1.0",
+    "repo": "notam-decoder",
+    "pypi": "notam-decoder",
+    "commands": [
+      "notam-decode"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/n/notam-decoder/notam-decoder_0.1.0_all.deb",
+    "pyz": [
+      "pyz/notam-decode.pyz"
+    ],
+    "description": "Decode ICAO NOTAMs (Notices to Airmen) into structured data and plain English"
+  },
+  {
+    "package": "solar-uav-sim",
+    "version": "1.2.0",
+    "repo": "solar-uav-sim",
+    "pypi": "solar-uav-sim",
+    "commands": [
+      "solar-uav-sim"
+    ],
+    "python_dependencies": [
+      "numpy",
+      "matplotlib"
+    ],
+    "apt_dependencies": [
+      "python3 (>= 3.10)",
+      "python3-numpy",
+      "python3-matplotlib"
+    ],
+    "deb": "pool/main/s/solar-uav-sim/solar-uav-sim_1.2.0_all.deb",
+    "pyz": [
+      "pyz/solar-uav-sim.pyz"
+    ],
+    "description": "Solar-powered UAV endurance simulator: energy-balance modeling and charge-consumption parity analysis"
+  },
+  {
+    "package": "uav-link-budget",
+    "version": "0.1.0",
+    "repo": "uav-link-budget",
+    "pypi": "uav-link-budget",
+    "commands": [
+      "uav-link-budget"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/u/uav-link-budget/uav-link-budget_0.1.0_all.deb",
+    "pyz": [
+      "pyz/uav-link-budget.pyz"
+    ],
+    "description": "UAV command and control link budgets in Python: Friis path loss, EIRP, link margin, maximum range, Fresnel zone, radio horizon, and Shannon capacity"
+  }
+]

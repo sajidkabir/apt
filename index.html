@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajid Kabir tools, apt repository</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1a1a1a}
+code,pre{background:#f2f2f2;border-radius:6px}
+pre{padding:14px;overflow-x:auto}
+code{padding:2px 6px}
+</style>
+</head>
+<body>
+<h1>Sajid Kabir tools</h1>
+<p>Open-source drone and aviation tools by Sajid Kabir Saji.
+Web versions at <a href="https://sajidkabir.com/tools">sajidkabir.com/tools</a>.</p>
+<h2>Debian and Ubuntu, apt</h2>
+<pre>curl -fsSL https://sajidkabir.github.io/apt/sajidkabir-tools.gpg | sudo gpg --dearmor -o /usr/share/keyrings/sajidkabir-tools.gpg
+echo "deb [signed-by=/usr/share/keyrings/sajidkabir-tools.gpg] https://sajidkabir.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/sajidkabir-tools.list
+sudo apt update
+sudo apt install isa-aero uav-link-budget jarus-sora drone-mission-planner</pre>
+<p>Signing key fingerprint: 4728 15E9 36D2 B828 1AB5 6420 D227 4444 1B52 85E0</p>
+<h2>Python, pipx or uv</h2>
+<pre>pipx install isa-aero
+uv tool install uav-link-budget</pre>
+<h2>Packages</h2>
+<p>counter-uas-sim, drone-autonomy-sim, drone-mission-planner, e6b,
+isa-aero, jarus-sora, lidar-mission-planner, naca-airfoil,
+notam-decoder, solar-uav-sim, uav-link-budget.
+metar-decoder-py is on PyPI.</p>
+</body>
+</html>
