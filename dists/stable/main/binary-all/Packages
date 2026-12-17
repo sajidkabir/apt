@@ -1,0 +1,165 @@
+Package: counter-uas-sim
+Version: 1.2.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10), python3-numpy
+Filename: pool/main/c/counter-uas-sim/counter-uas-sim_1.2.0_all.deb
+Size: 12906
+MD5sum: 8f6e9309679d4dbeb99158b3a91a764d
+SHA1: 0a2117e357d2d9b5f0f5fec2346e30b0bc9632a1
+SHA256: 6379553dc2a76424fb43364785bdddc1162bc51bb7bfb6e6ca78634535579c7e
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/counter-uas-sim
+Description: Counter-UAS defence simulation for research and education: detection, tracking, threat assessment, and low-cost interceptor engagement analysis
+
+Package: drone-autonomy-sim
+Version: 1.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/d/drone-autonomy-sim/drone-autonomy-sim_1.1.0_all.deb
+Size: 10930
+MD5sum: 3b056f821fbbd5978dd04d0a44db3982
+SHA1: 82e37365d0c3c0ec1b6a6c5ac42cd08db72fba7b
+SHA256: d4b34a5631ea176bd8ef6427386e8a4f4fe315ffc310c421bfa21145d56c04ff
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/drone-autonomy-sim
+Description: Onboard autonomous decision-making for drones: sense-decide-act loop, A* planning, dynamic replanning, and battery-aware return-to-home
+
+Package: drone-mission-planner
+Version: 1.2.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/d/drone-mission-planner/drone-mission-planner_1.2.0_all.deb
+Size: 13606
+MD5sum: e37069edee59ed14dd55543de22297a7
+SHA1: d155227819c189efc613c380c21cbaa18d641788
+SHA256: 41704dd6d8e121a94aeedbae0df11b9ea6fc8a236c6ced2ff65c9509adc326e0
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/drone-mission-planner
+Description: Multirotor mission planner: leg computation, polygon geofence checks, and energy feasibility with reserve margins
+
+Package: e6b
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/e/e6b/e6b_0.1.0_all.deb
+Size: 8078
+MD5sum: a49d04c10c1177cd23fafd3f46574a65
+SHA1: c513595ffaeede3857d374e37f49b1831ba1550a
+SHA256: 4fdb9b93361889dea9765eab0dbc452ddb913af982b594b82c14a2de9ef86cfa
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/e6b
+Description: E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs
+
+Package: isa-aero
+Version: 1.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/i/isa-aero/isa-aero_1.1.0_all.deb
+Size: 8488
+MD5sum: 8155aab0ec493c974a181067f794fca0
+SHA1: b9665bc0b2a6018611587b55c83b19a5491cfebb
+SHA256: 1b73a5029dbfb6f100ab2d83412313e7380bba0b65da991f0b06bd9e9686ce37
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/isa-aero
+Description: ISA atmosphere and aerodynamics utilities: layered standard atmosphere model, airspeed conversions, altimetry (pressure/density altitude, QNH/QFE), and basic aero quantities
+
+Package: jarus-sora
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/j/jarus-sora/jarus-sora_0.1.0_all.deb
+Size: 11746
+MD5sum: 9ba1cae9b013c79f1631c6239085d39a
+SHA1: 40d1be0fedc828a16da68cead5fb9a3522575629
+SHA256: 2c3cb8e18b794fac1aa80732b3a584e36a61736a193c51dab6f8fb2c0723399f
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/jarus-sora
+Description: JARUS SORA 2.5 risk assessment in Python: ground and air risk classes, TMPR, SAIL, and Operational Safety Objectives
+
+Package: lidar-mission-planner
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/l/lidar-mission-planner/lidar-mission-planner_0.1.0_all.deb
+Size: 11466
+MD5sum: 5ccf00aa3635fdf918b63b7679bc3f4e
+SHA1: 7aacdc2fa5dc325058c5d6a7574489b0c9142ca5
+SHA256: 918acf8471d8ee7386d0ff94fd463115d7ada054d13b9aeeac5f78d9b9d7cdb4
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/lidar-mission-planner
+Description: Airborne LiDAR mission planning in Python: swath geometry, pulse density, USGS 3DEP quality checks, flight lines, and export
+
+Package: naca-airfoil
+Version: 1.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10), python3-numpy, python3-matplotlib
+Filename: pool/main/n/naca-airfoil/naca-airfoil_1.1.0_all.deb
+Size: 10292
+MD5sum: 37974505d69af4ff7ace9abfa37a0f22
+SHA1: d83bd9476ebe737747fefed3b20bdda6b9ea1bfe
+SHA256: 8a73dce6d5224439fd914e64b2a6073e7df3cc5dc30cbcbba057f3c98934fcdb
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/naca-airfoil
+Description: NACA 4-digit airfoil generator and analyzer: coordinates, thin-airfoil and panel-method aerodynamics, export and plotting
+
+Package: notam-decoder
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/n/notam-decoder/notam-decoder_0.1.0_all.deb
+Size: 10840
+MD5sum: 77ee871373cd4cb9830e36cb96dfde25
+SHA1: a3316b67aa08fabab5c618eea531570efffaba3d
+SHA256: a56944a70603d1333d36d7fd517bb2e050c0c477474ae6f304b7445c477c25d5
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/notam-decoder
+Description: Decode ICAO NOTAMs (Notices to Airmen) into structured data and plain English
+
+Package: solar-uav-sim
+Version: 1.2.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10), python3-numpy, python3-matplotlib
+Filename: pool/main/s/solar-uav-sim/solar-uav-sim_1.2.0_all.deb
+Size: 11488
+MD5sum: 4b7fe0f26cb1740939bd19e8a10ff830
+SHA1: c7b44f639321f2574c9f25040655f0a9e8c8a4a8
+SHA256: df8724ea93b33152f20e9ef5eaab7191d39e3bdf1922aa76177ccde2a7ee365b
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/solar-uav-sim
+Description: Solar-powered UAV endurance simulator: energy-balance modeling and charge-consumption parity analysis
+
+Package: uav-link-budget
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/u/uav-link-budget/uav-link-budget_0.1.0_all.deb
+Size: 9390
+MD5sum: 713b2639059ed025725bc369b81e4676
+SHA1: 288c11732ea8e6e8bd9bca4d78dc87156e841fe9
+SHA256: ae1a73e0e0e466e1945dd319cf67a7c2dea3b2fde289cf786c57ddf9a4e9ebbd
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/uav-link-budget
+Description: UAV command and control link budgets in Python: Friis path loss, EIRP, link margin, maximum range, Fresnel zone, radio horizon, and Shannon capacity
+
