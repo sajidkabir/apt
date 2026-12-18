@@ -1,20 +1,20 @@
 Architectures: all
 Codename: stable
 Components: main
-Date: Thu, 17 Dec 2026 14:20:44 +0000
+Date: Fri, 18 Dec 2026 07:58:39 +0000
 Description: Open-source drone and aviation tools by Sajid Kabir Saji
 Label: sajidkabir-tools
 Origin: Sajid Kabir Saji
 Suite: stable
 MD5Sum:
- 8c03c8e0d138934ffca762101ddcd691             6761 main/binary-all/Packages
- dc1cc45918debfb28b5a0d39dbe4aeb3             2452 main/binary-all/Packages.gz
+ 050c2598c5bb9a8250d0f58153434090             7385 main/binary-all/Packages
+ 814dd6c0d292f76457f801d25c0b6fee             2667 main/binary-all/Packages.gz
 SHA1:
- b535eb80cf5c07ccc6117036e9db3e60bbda0645             6761 main/binary-all/Packages
- 1f8eeae93452391c12fc51419689047b58236365             2452 main/binary-all/Packages.gz
+ af7b1f515eb8bb6669d5930f7c861f96ebc528ed             7385 main/binary-all/Packages
+ e61a1674cc6823835532ce3d6558d923e6d8cda2             2667 main/binary-all/Packages.gz
 SHA256:
- 5c7a3571dff268e3f474054867ed3808209a6f1e2d4767c5b6a241884f6b0789             6761 main/binary-all/Packages
- b54d6a57183e5d94db7a4afcb1307cc9a7a6919413e66ae0437239cec26eb03f             2452 main/binary-all/Packages.gz
+ b63ea644e80b17f1076329e656dc92bcfddae794531320537cc34166a463795d             7385 main/binary-all/Packages
+ 2ab016dbf93194713a4fbcbb5eff8121e81f5e8ed5d32ec62559224f244caccd             2667 main/binary-all/Packages.gz
 SHA512:
- 41e94afcbde7fe403b3079ee2782deea63fb9376e3cb376b6d4b02307413ec9ed77989db133b3bbfb0db1247354e630079dbf5824cb0f25a9086470705229559             6761 main/binary-all/Packages
- c4ab50d8e447ca9fe193297bfb4db4fd290fdb31ee820f638279569fb068b9201169044d825de7f682bb88af2bb3b27a7338f28a9352df55618d2f8e4fec1513             2452 main/binary-all/Packages.gz
+ b3393fa2d9635cf60e056a8814d81d09e49398d02fe02a311cedae3e007619e8af6705c2cd102aa9c3ec1408af9c178d627b618eff204bebcb8712e2ba335eb5             7385 main/binary-all/Packages
+ 7850a2e2a866a0e373354f41b4134f6f61b51bf3fc04c8a106939d363f613be638cc463fc9a2dc448337838d45beda7354036c7c0bf6b2fbb9e8bfdd2df99fbb             2667 main/binary-all/Packages.gz
