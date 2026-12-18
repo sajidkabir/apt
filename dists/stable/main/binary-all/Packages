@@ -4,10 +4,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10), python3-numpy
 Filename: pool/main/c/counter-uas-sim/counter-uas-sim_1.2.0_all.deb
-Size: 12906
-MD5sum: 8f6e9309679d4dbeb99158b3a91a764d
-SHA1: 0a2117e357d2d9b5f0f5fec2346e30b0bc9632a1
-SHA256: 6379553dc2a76424fb43364785bdddc1162bc51bb7bfb6e6ca78634535579c7e
+Size: 12904
+MD5sum: b5fc50830a4ac1963e52d0ec091f0c43
+SHA1: 82f3d1d6dd24eaa07f5c06d778a7ff93667ccc95
+SHA256: 145427c677d14b652f9f171cee4d4b27509272d17b05f3dd9de17dbf14ae36a3
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/counter-uas-sim
@@ -20,9 +20,9 @@ Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/d/drone-autonomy-sim/drone-autonomy-sim_1.1.0_all.deb
 Size: 10930
-MD5sum: 3b056f821fbbd5978dd04d0a44db3982
-SHA1: 82e37365d0c3c0ec1b6a6c5ac42cd08db72fba7b
-SHA256: d4b34a5631ea176bd8ef6427386e8a4f4fe315ffc310c421bfa21145d56c04ff
+MD5sum: b63746843f1557d9d8452cd76555f78e
+SHA1: d39d10bad70b8853e6a66a12de867b7c36cce5a5
+SHA256: c88f776fdfdb04b7d8cb2b94b956af2e7c9fde6cc42532f5133a987746ef7399
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/drone-autonomy-sim
@@ -35,9 +35,9 @@ Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/d/drone-mission-planner/drone-mission-planner_1.2.0_all.deb
 Size: 13606
-MD5sum: e37069edee59ed14dd55543de22297a7
-SHA1: d155227819c189efc613c380c21cbaa18d641788
-SHA256: 41704dd6d8e121a94aeedbae0df11b9ea6fc8a236c6ced2ff65c9509adc326e0
+MD5sum: 20b504973612f611da900f2023185bc8
+SHA1: b8ab3058e76ccf09d458a5c75bfb2f32f059972c
+SHA256: bfb7765dd27539174ec81937aa2951d5897d3cde9b34b2620c74c9483a659ca9
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/drone-mission-planner
@@ -49,14 +49,29 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/e/e6b/e6b_0.1.0_all.deb
-Size: 8078
-MD5sum: a49d04c10c1177cd23fafd3f46574a65
-SHA1: c513595ffaeede3857d374e37f49b1831ba1550a
-SHA256: 4fdb9b93361889dea9765eab0dbc452ddb913af982b594b82c14a2de9ef86cfa
+Size: 8080
+MD5sum: fa098b5cbd63ca1afa1e3fe2b80d1241
+SHA1: 3ecd225881f53decc9302c1ee280c774cee0f3bd
+SHA256: 2e88997e0a058a485816b741647fa42bac3de9a4de49f22ed483313209540862
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/e6b
 Description: E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs
+
+Package: flight-log-analyzer
+Version: 0.1.0
+Architecture: all
+Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
+Depends: python3 (>= 3.10)
+Filename: pool/main/f/flight-log-analyzer/flight-log-analyzer_0.1.0_all.deb
+Size: 7946
+MD5sum: daa8ad551e44da505a6d1566ae93ced3
+SHA1: 2e9b385249ef26c5548a98ebdd781f45cc1db29b
+SHA256: 486c8d82f57997550c3aa465934b027ecd81e076c9b81eb4e07661053c6d6d4c
+Section: science
+Priority: optional
+Homepage: https://github.com/sajidkabir/flight-log-analyzer
+Description: Plain-English health reports from drone flight log CSVs: PX4 ulog2csv, DJI CSV, Betaflight blackbox CSV, and generic CSV
 
 Package: isa-aero
 Version: 1.1.0
@@ -64,10 +79,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/i/isa-aero/isa-aero_1.1.0_all.deb
-Size: 8488
-MD5sum: 8155aab0ec493c974a181067f794fca0
-SHA1: b9665bc0b2a6018611587b55c83b19a5491cfebb
-SHA256: 1b73a5029dbfb6f100ab2d83412313e7380bba0b65da991f0b06bd9e9686ce37
+Size: 8486
+MD5sum: a0c589c2cb9f4bb1d41c5db4f97ed23f
+SHA1: e344b00de9805d3fa6fde329e8d6935a04701891
+SHA256: 8dc012049fe9ab522474fd1f481bb91be99570b7e8dc619856d987b81a48dd9f
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/isa-aero
@@ -79,10 +94,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/j/jarus-sora/jarus-sora_0.1.0_all.deb
-Size: 11746
-MD5sum: 9ba1cae9b013c79f1631c6239085d39a
-SHA1: 40d1be0fedc828a16da68cead5fb9a3522575629
-SHA256: 2c3cb8e18b794fac1aa80732b3a584e36a61736a193c51dab6f8fb2c0723399f
+Size: 11748
+MD5sum: cde87ae23e76343f303e7318fcae2a3b
+SHA1: 405f5cf45e679c68959d0dcac4eb4da524214abf
+SHA256: 496bd66cdf7dc36fb36bd419a453b2ffe71468634fe58cea39c53a72c48b32ac
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/jarus-sora
@@ -94,10 +109,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/l/lidar-mission-planner/lidar-mission-planner_0.1.0_all.deb
-Size: 11466
-MD5sum: 5ccf00aa3635fdf918b63b7679bc3f4e
-SHA1: 7aacdc2fa5dc325058c5d6a7574489b0c9142ca5
-SHA256: 918acf8471d8ee7386d0ff94fd463115d7ada054d13b9aeeac5f78d9b9d7cdb4
+Size: 11470
+MD5sum: d8a6460bc21ee1a13099653d794109f4
+SHA1: e88b0b9d9d643bbad1909f3969070306db58bd84
+SHA256: bfbafc499b607ff7fe9e63cc1c3e501c8e8c5980792ea34bf098751736608c31
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/lidar-mission-planner
@@ -110,9 +125,9 @@ Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10), python3-numpy, python3-matplotlib
 Filename: pool/main/n/naca-airfoil/naca-airfoil_1.1.0_all.deb
 Size: 10292
-MD5sum: 37974505d69af4ff7ace9abfa37a0f22
-SHA1: d83bd9476ebe737747fefed3b20bdda6b9ea1bfe
-SHA256: 8a73dce6d5224439fd914e64b2a6073e7df3cc5dc30cbcbba057f3c98934fcdb
+MD5sum: 912e28cad00d2e4bb32f92bc9a18e1a8
+SHA1: 751893b61812c36746c7bdd8f6218456eb44c8b5
+SHA256: dea4be035a42843a840bcf5c10cc73ed4dbe568ac931f2c342f50b7611181a97
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/naca-airfoil
@@ -125,9 +140,9 @@ Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/n/notam-decoder/notam-decoder_0.1.0_all.deb
 Size: 10840
-MD5sum: 77ee871373cd4cb9830e36cb96dfde25
-SHA1: a3316b67aa08fabab5c618eea531570efffaba3d
-SHA256: a56944a70603d1333d36d7fd517bb2e050c0c477474ae6f304b7445c477c25d5
+MD5sum: 0d5a47d8039cb06146e1863bdf0bfbdf
+SHA1: 8c26b7035931e87e03115f7f6401f8752bef939f
+SHA256: e0794ccf9645463dfc457b9e910b684ee50b789c86055bac7950183e7f389313
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/notam-decoder
@@ -139,10 +154,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10), python3-numpy, python3-matplotlib
 Filename: pool/main/s/solar-uav-sim/solar-uav-sim_1.2.0_all.deb
-Size: 11488
-MD5sum: 4b7fe0f26cb1740939bd19e8a10ff830
-SHA1: c7b44f639321f2574c9f25040655f0a9e8c8a4a8
-SHA256: df8724ea93b33152f20e9ef5eaab7191d39e3bdf1922aa76177ccde2a7ee365b
+Size: 11486
+MD5sum: b18848bf3a1865f610b8bbad02138892
+SHA1: a8911963c0a5f3078b845cc7eddf7b7ef3aea3c8
+SHA256: 9059db2b6ef62c8f26b9c49eea787de450857732f2ddd9f402ca66bcc50550ab
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/solar-uav-sim
@@ -154,10 +169,10 @@ Architecture: all
 Maintainer: Sajid Kabir Saji <sajidkabirsaji@gmail.com>
 Depends: python3 (>= 3.10)
 Filename: pool/main/u/uav-link-budget/uav-link-budget_0.1.0_all.deb
-Size: 9390
-MD5sum: 713b2639059ed025725bc369b81e4676
-SHA1: 288c11732ea8e6e8bd9bca4d78dc87156e841fe9
-SHA256: ae1a73e0e0e466e1945dd319cf67a7c2dea3b2fde289cf786c57ddf9a4e9ebbd
+Size: 9388
+MD5sum: ee36961af2c75385142b3d425ba88b31
+SHA1: 3a45b33ce63c015ececfd848aac9fce56a74228c
+SHA256: 6ec16bbe2f6f702d07dc5a96c6aa50bed15d4eb64190ef4a36074715a24f44cc
 Section: science
 Priority: optional
 Homepage: https://github.com/sajidkabir/uav-link-budget
