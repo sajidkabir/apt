@@ -75,6 +75,26 @@
     "description": "E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs"
   },
   {
+    "package": "flight-log-analyzer",
+    "version": "0.1.0",
+    "repo": "flight-log-analyzer",
+    "pypi": "flight-log-analyzer",
+    "commands": [
+      "fla",
+      "flight-log-analyzer"
+    ],
+    "python_dependencies": [],
+    "apt_dependencies": [
+      "python3 (>= 3.10)"
+    ],
+    "deb": "pool/main/f/flight-log-analyzer/flight-log-analyzer_0.1.0_all.deb",
+    "pyz": [
+      "pyz/flight-log-analyzer.pyz",
+      "pyz/fla.pyz"
+    ],
+    "description": "Plain-English health reports from drone flight log CSVs: PX4 ulog2csv, DJI CSV, Betaflight blackbox CSV, and generic CSV"
+  },
+  {
     "package": "isa-aero",
     "version": "1.1.0",
     "repo": "isa-aero",

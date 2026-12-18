@@ -5,7 +5,7 @@ Web versions: https://sajidkabir.com/tools
 
 ## Install routes
 
-### 1. pipx or uv (recommended for Python users, all 12 tools)
+### 1. pipx or uv (recommended for Python users, all 13 tools)
 
 ```bash
 pipx install isa-aero
@@ -26,7 +26,7 @@ pip install isa-aero
 ```
 
 PyPI names: counter-uas-sim, drone-autonomy-sim, drone-mission-planner,
-e6b-flight-computer, isa-aero, jarus-sora, lidar-mission-planner,
+e6b-flight-computer, flight-log-analyzer, isa-aero, jarus-sora, lidar-mission-planner,
 metar-decoder-py, naca-airfoil, notam-decoder, solar-uav-sim,
 uav-link-budget.
 
@@ -70,11 +70,11 @@ need Matplotlib, installed on the system.
 ```
 
 The script uses pipx if present, else uv, else pip with `--user`.
-It covers all 12 tools through PyPI, including metar-decoder-py.
+It covers all 13 tools through PyPI, including metar-decoder-py.
 
 ## Coverage and honest status
 
-- .deb and .pyz built and command-tested for 11 tools on 17 Dec 2026:
+- .deb and .pyz built for 12 tools (11 on 17 Dec 2026, flight-log-analyzer added 18 Dec 2026):
   counter-uas-sim, drone-autonomy-sim, drone-mission-planner, e6b,
   isa-aero, jarus-sora, lidar-mission-planner, naca-airfoil,
   notam-decoder, solar-uav-sim, uav-link-budget.

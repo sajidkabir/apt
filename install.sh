@@ -3,7 +3,7 @@
 # Usage: ./install.sh [--list] [tool ...]
 set -eu
 
-TOOLS="counter-uas-sim drone-autonomy-sim drone-mission-planner e6b-flight-computer isa-aero jarus-sora lidar-mission-planner metar-decoder-py naca-airfoil notam-decoder solar-uav-sim uav-link-budget"
+TOOLS="counter-uas-sim drone-autonomy-sim drone-mission-planner e6b-flight-computer flight-log-analyzer isa-aero jarus-sora lidar-mission-planner metar-decoder-py naca-airfoil notam-decoder solar-uav-sim uav-link-budget"
 
 if [ "${1:-}" = "--list" ]; then
     for t in $TOOLS; do echo "$t"; done
